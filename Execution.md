@@ -1,0 +1,106 @@
+<pre>
+.
+├── index.html（ブラウザ読み込み、ゲーム起動）
+├── css（jQuery関連は省略）
+│   ├── mine.css（独自CSS）
+├── img
+│   ├── arrange01.png
+│   ├── arrange02.png
+│   ├── arrange03.png
+│   ├── arrange04.png
+│   ├── arrange05.png
+│   ├── arrange06.png
+│   ├── arrange07.png
+│   ├── arrange08.png
+│   ├── arrange09.png
+│   ├── arrange10.png
+│   ├── arrange11.png
+│   ├── arrange12.png
+│   ├── arrange13.png
+│   ├── arrange14.png
+│   ├── arrange15.png
+│   ├── arrange16.png
+│   ├── arrange17.png
+│   ├── arrange18.png
+│   ├── arrange19.png
+│   ├── arrange20.png
+│   ├── arrange21.png
+│   ├── arrange22.png
+│   ├── arrange23.png
+│   ├── arrange24.png
+│   ├── arrange25.png
+│   ├── arrange26.png
+│   ├── arrange27.png
+│   ├── arrange28.png
+│   ├── arrange29.png
+│   ├── arrange30.png
+│   ├── arrange31.png
+│   ├── arrange32.png
+│   ├── arrange33.png
+│   ├── arrange34.png
+│   ├── arrange35.png
+│   ├── arrange36.png
+│   ├── arrange37.png
+│   ├── arrange38.png
+│   ├── arrange39.png
+│   ├── arrange40.png
+│   ├── arrange41.png
+│   ├── arrange42.png
+│   ├── arrange43.png
+│   ├── arrange44.png
+│   ├── arrange45.png
+│   ├── arrange46.png
+│   ├── arrange47.png
+│   ├── arrange48.png
+│   ├── arrange49.png
+│   ├── arrange50.png
+│   ├── empty.svg
+│   ├── f_fu.png
+│   ├── f_fu.svg
+│   ├── f_gi.png
+│   ├── f_gi.svg
+│   ├── f_hi.png
+│   ├── f_hi.svg
+│   ├── f_ka.png
+│   ├── f_ka.svg
+│   ├── f_ke.png
+│   ├── f_ke.svg
+│   ├── f_ki.png
+│   ├── f_ki.svg
+│   ├── f_ky.png
+│   ├── f_ky.svg
+│   ├── f_ng.svg
+│   ├── f_nk.svg
+│   ├── f_ny.svg
+│   ├── f_ou.svg
+│   ├── f_ry.svg
+│   ├── f_to.svg
+│   ├── f_um.svg
+│   ├── logo.png
+│   ├── s_fu.png
+│   ├── s_fu.svg
+│   ├── s_gi.png
+│   ├── s_gi.svg
+│   ├── s_hi.png
+│   ├── s_hi.svg
+│   ├── s_ka.png
+│   ├── s_ka.svg
+│   ├── s_ke.png
+│   ├── s_ke.svg
+│   ├── s_ki.png
+│   ├── s_ki.svg
+│   ├── s_ky.png
+│   ├── s_ky.svg
+│   ├── s_ng.svg
+│   ├── s_nk.svg
+│   ├── s_ny.svg
+│   ├── s_ou.svg
+│   ├── s_ry.svg
+│   ├── s_to.svg
+│   ├── s_um.svg
+│   └── standard.png
+├── index.html
+├── js（jQuery関連は省略）
+│   └── fastclick.js
+└── shogi33.js（トランスパイル済みJSファイル）
+</pre>
