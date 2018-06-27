@@ -99,7 +99,6 @@
 │   ├── s_to.svg
 │   ├── s_um.svg
 │   └── standard.png
-├── index.html
 ├── js（jQuery関連は省略）
 │   └── fastclick.js
 └── shogi33.js（トランスパイル済みJSファイル）
