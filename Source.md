@@ -10,7 +10,6 @@
 ├── test（テストスクリプト）
 │   ├── 9masuTest.coffee
 │   ├── 9reading.coffee
-│   ├── array-test.coffee
 │   ├── boardTest.coffee
 │   ├── fu_tesuji.coffee
 │   ├── playerTest.coffee
