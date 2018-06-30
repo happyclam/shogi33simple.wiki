@@ -3,6 +3,7 @@
 ├── index.html（ブラウザ読み込み、ゲーム起動）
 ├── css（jQuery関連は省略）
 │   ├── mine.css（独自CSS）
+│   ├── *.svg（持ち駒用アイコン、imgディレクトリと同じもの）
 ├── img
 │   ├── arrange01.png
 │   ├── arrange02.png
