@@ -10,3 +10,5 @@ mocha4.0.1
 babel-core6.26.0
 Webpack3.8.1
 
+### バージョン管理
+git2.10.1
